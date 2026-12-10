@@ -1,0 +1,52 @@
+/* do while loops 
+بتكرر الحاجه كذا مره ولكن بتنفذ الكود مره واحده على الاقل 
+ولو فى condition هتفضل تنفذ ال loops
+do{
+    اعمل الحاجه دى
+} 
+while(الشرط)
+
+EX:
+let i=8
+do{
+console.log(i)
+i++
+}
+while(i<5)
+
+
+//////Arrayes/////
+بتشيل اكتر من قيمه فى value واحد
+let arr=[10,20,30,40]
+console.log(arr[0])/////10
+console.log(arr[1])////20
+console.log(arr[2])////30
+console.log(arr[3])////40
+
+
+
+/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/
